@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Tasks</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="main-panel">
+        <h1>My Tasks</h1>
+        <form id="todo-form">
+          <input id="todo-input" type="text" placeholder="Add a task" required />
+          <button type="submit">Add</button>
+        </form>
+        <ul id="todo-list" aria-live="polite"></ul>
+        <p id="empty-state" class="empty">No tasks yet.</p>
+        <div class="tabs" role="tablist" aria-label="Task filters">
+          <button id="tab-open" class="tab-button is-active" type="button" role="tab" aria-selected="true">
+            Open
+          </button>
+          <button id="tab-completed" class="tab-button" type="button" role="tab" aria-selected="false">
+            Completed
+            <span id="completed-badge" class="tab-badge" aria-live="polite">0</span>
+          </button>
+        </div>
+        <div class="controls">
+          <span id="count">0 items</span>
+          <button id="clear-done" class="link-button" type="button">Clear completed</button>
+        </div>
+      </section>
+
+      <aside class="side-panel">
+        <h2>Recent Tasks</h2>
+        <ul id="side-list" aria-live="polite"></ul>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
